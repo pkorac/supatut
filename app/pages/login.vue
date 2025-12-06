@@ -19,8 +19,6 @@ const code = ref([]);
 const supabase = useSupabaseClient();
 const user = useSupabaseUser();
 
-// const user = ref({ name: "peter", email: "peter@sem.com" });
-
 async function signIn() {
 	if (!email.value) return;
 	const { data, error } = await supabase.auth.signInWithOtp({

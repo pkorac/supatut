@@ -1,5 +1,5 @@
 <template>
 	<div>Hello World</div>
-	<UButton label="Click me" />
+	<UButton label="Go to login" to="/login" />
 </template>
 <script setup lang="ts"></script>
